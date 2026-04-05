@@ -1,7 +1,25 @@
-django>=5.0
+# Django REST Framework (DRF)
+# Used to build RESTful APIs (serializers, viewsets, authentication, etc.)
 djangorestframework>=3.14
+
+# Simple JWT authentication for DRF
+# Adds JSON Web Token (JWT) support for login/authentication in APIs
 djangorestframework-simplejwt>=5.3
+
+# Official MongoDB driver for Python
+# Low-level interface to interact directly with MongoDB databases
 pymongo>=4.0
+
+# MongoEngine ORM-like layer for MongoDB
+# Provides a higher-level, Django-style way to define models and interact with MongoDB
 mongoengine>=0.27
+
+# Django CORS Headers
+# Allows handling Cross-Origin Resource Sharing (CORS)
+# Useful when your frontend (e.g., React) runs on a different domain/port
 django-cors-headers>=4.0
+
+# Django Channels
+# Adds support for WebSockets, async handling, and real-time features
+# Required for ASGI setups (e.g., using Daphne)
 channels>=4.0
